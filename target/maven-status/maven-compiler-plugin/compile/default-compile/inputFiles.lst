@@ -1,0 +1,16 @@
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/domain/UserEntity.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/api/dto/UpdateUserRequest.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/api/UserController.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/UsersApplication.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/config/AppProperties.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/config/SecurityConfig.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/security/JwtUtil.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/api/dto/UserResponse.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/api/ErrorMessage.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/repository/UserRepository.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/api/dto/PhoneDTO.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/api/dto/PatchUserRequest.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/api/GlobalExceptionHandler.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/api/dto/CreateUserRequest.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/domain/PhoneEntity.java
+/Users/dantericalde/Development2/users/src/main/java/com/example/users/service/UserService.java
